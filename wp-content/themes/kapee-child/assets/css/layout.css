@@ -1,0 +1,8 @@
+/* Apply explicitly to future WPBakery wrappers; never target .container or .vc_row. */
+.ow-foundation :is(.ow-scope,.ow-scope *) { box-sizing:border-box; }
+.ow-foundation .ow-container { inline-size:min(var(--ow-content-width), calc(100% - 2 * var(--ow-gutter))); margin-inline:auto; }
+.ow-foundation .ow-section { padding-block:var(--ow-section-space); }
+.ow-foundation .ow-stack > * + * { margin-block-start:var(--ow-space-6); }
+.ow-foundation .ow-grid { display:grid; gap:var(--ow-grid-gap); }
+.ow-foundation .ow-grid > * { min-inline-size:0; }
+.ow-foundation .ow-surface { background:var(--ow-canvas); color:var(--ow-ink); }

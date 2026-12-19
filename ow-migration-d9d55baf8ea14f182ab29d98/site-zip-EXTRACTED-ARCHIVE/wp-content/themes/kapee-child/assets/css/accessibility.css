@@ -1,0 +1,5 @@
+/* Only opt-in controls; never remove Kapee/native outlines globally. */
+.ow-foundation :is(.ow-scope a,.ow-scope button,.ow-scope input,.ow-scope select,.ow-scope textarea,.ow-scope summary,.ow-button,.ow-icon-button,.ow-input):focus-visible { outline:2px solid var(--ow-focus); outline-offset:3px; box-shadow:0 0 0 2px var(--ow-surface); }
+.ow-foundation .ow-on-brand { --ow-focus:#fff; --ow-surface:#24438a; }
+@media (prefers-reduced-motion:reduce) { body.ow-foundation { --ow-motion-duration:0ms; } .ow-foundation .ow-scope { scroll-behavior:auto; } }
+@media (forced-colors:active) { .ow-foundation :is(.ow-button,.ow-input) { border-color:ButtonText; } }

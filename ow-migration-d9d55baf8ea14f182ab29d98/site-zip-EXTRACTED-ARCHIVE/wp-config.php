@@ -1,0 +1,21 @@
+<?php
+define('DB_NAME','ow_release');
+define('DB_USER','ow_release');
+define('DB_PASSWORD','IMPORT_MUST_REPLACE');
+define('DB_HOST','localhost');
+define('DB_CHARSET','utf8mb4');
+define('DB_COLLATE','');
+define('WP_ENVIRONMENT_TYPE','production');
+define('WP_DEBUG',false);
+define('DISALLOW_FILE_EDIT',true);
+define('AUTH_KEY','72b431135a04f83c9fca38c6174dae980ecdde96ba11f6b326ceb5d7e8096c70');
+define('SECURE_AUTH_KEY','aa6a64677604b65d518356ef3928f423aa88ddbd142bb9584e926b9b31bdd5de');
+define('LOGGED_IN_KEY','a217ded5aa768575c809da5b369d837e0e1dcddcca2956cb9454d3d2feb73fd8');
+define('NONCE_KEY','58313ebbbe2225b6fd17e6a1401a33d6f2895d14e36ad70d35cf9ef91e444df5');
+define('AUTH_SALT','8d685e528997c6c0598e6fe029f4d3a80c912623992148096817d9b66ca89803');
+define('SECURE_AUTH_SALT','cfb46361d1618907e5325a22d7c1bdb63b0fbd398260eb2276628ce832223673');
+define('LOGGED_IN_SALT','9789a9eac0460ebbe89c3abdc80d7c3c1c415c8502fed03c7f059f71562064ae');
+define('NONCE_SALT','c13c24252523dcdde422d9cec47cf2ba8b9c878e3f150cba742d43b691b8c47a');
+$table_prefix='wp_';
+if(!defined('ABSPATH'))define('ABSPATH',__DIR__.'/');
+require_once ABSPATH.'wp-settings.php';

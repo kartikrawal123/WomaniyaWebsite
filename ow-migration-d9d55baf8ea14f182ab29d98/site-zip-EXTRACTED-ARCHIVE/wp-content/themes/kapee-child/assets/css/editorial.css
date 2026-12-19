@@ -1,0 +1,127 @@
+/* Editorial page only. Native Kapee shell and WooCommerce retain their own layout. */
+.ow-editorial-page #main-content{padding:0;background:var(--ow-canvas)}
+.ow-editorial-page #main-content>.container{width:100%;max-width:none;padding:0}
+.ow-editorial-page #main-content .row,.ow-editorial-page .vc_row{margin:0}
+.ow-editorial-page #main-content .content-area,.ow-editorial-page .vc_column-inner{padding:0;width:100%;max-width:none}
+.ow-editorial-page .wpb_content_element,.ow-editorial-page .wpb_wrapper>p:empty{margin:0}
+.ow-editorial-page :where(#main-content) .ow-scope{color:var(--ow-ink);font-family:var(--ow-font-body)}
+.ow-ed-wrap{width:calc(100% - 96px);max-width:1280px;margin-inline:auto}
+.ow-ed-section{padding-block:88px}
+.ow-editorial-page figure{margin:0;position:relative;overflow:hidden;background:#e8e3da}
+.ow-editorial-page figure img{width:100%;height:100%;object-fit:cover;display:block}
+.ow-editorial-page :where(#main-content) .ow-scope h1,.ow-editorial-page :where(#main-content) .ow-scope h2,.ow-editorial-page :where(#main-content) .ow-scope h3{font-family:var(--ow-font-display);font-weight:400;letter-spacing:-.045em;color:var(--ow-ink)}
+.ow-editorial-page :where(#main-content) .ow-scope h2{font-size:clamp(34px,4vw,52px);line-height:1.1;margin:0 0 32px}
+.ow-editorial-page :where(#main-content) .ow-scope em{font-weight:400;color:var(--ow-brand)}
+.ow-editorial-page .ow-ed-eyebrow{font:500 12px/1.5 var(--ow-font-body);letter-spacing:.13em;text-transform:uppercase;margin:0 0 20px;color:var(--ow-brand)}
+.ow-ed-preview-notice{margin:0;padding:9px 20px;background:#e7ecf5;color:var(--ow-brand);text-align:center;font:12px/1.5 var(--ow-font-body)}
+.ow-ed-hero{display:grid;grid-template-columns:38% 62%;min-height:570px}
+.ow-ed-hero figure{grid-column:2;grid-row:1;min-height:570px}
+.ow-ed-hero figure img{position:absolute;object-position:50% 42%}
+.ow-ed-hero-copy{grid-column:1;grid-row:1;padding:64px 30px 64px max(48px,calc((100vw - 1280px)/2));align-self:center}
+.ow-editorial-page .ow-ed-hero h1{font-size:clamp(58px,6vw,86px);line-height:.99;margin:0 0 28px}
+.ow-ed-hero-copy>p:not(.ow-ed-eyebrow){max-width:300px;font-size:16px;line-height:1.7;margin-bottom:28px}
+.ow-ed-hero .ow-button{display:inline-flex;gap:24px;padding:16px 24px;min-height:52px}
+.ow-ed-caption{padding-block:18px;border-bottom:1px solid #d9d6ce;font:12px/1.5 var(--ow-font-body);letter-spacing:.04em}
+.ow-ed-image-note{position:absolute;bottom:12px;left:12px;max-width:calc(100% - 24px);background:#faf8f3ed;padding:6px 9px;color:var(--ow-ink);font:11px/1.4 var(--ow-font-body)}
+.ow-ed-image-placeholder{display:grid;place-items:center;min-height:300px;padding:30px;color:var(--ow-muted)}
+.ow-ed-categories{display:grid;grid-template-columns:1.1fr .95fr .95fr;gap:26px;align-items:start}
+.ow-ed-category{display:block;color:var(--ow-ink)}
+.ow-ed-category:nth-child(2){margin-top:48px}.ow-ed-category:nth-child(3){margin-top:96px}
+.ow-ed-category figure{aspect-ratio:3/4}
+.ow-ed-category:nth-child(1) figure{aspect-ratio:4/5}
+.ow-ed-category>div{display:flex;justify-content:space-between;align-items:center;gap:8px;padding-top:18px}
+.ow-editorial-page .ow-ed-category h3{font-size:30px;margin:0}
+.ow-ed-category>div span{font:13px var(--ow-font-body)}
+.ow-ed-category>p{font:12px/1.5 var(--ow-font-body);color:var(--ow-muted);margin-top:8px}
+.ow-ed-category img,.ow-ed-product img{transition:transform .35s ease}
+@media(hover:hover){.ow-ed-category:hover img,.ow-ed-product a:hover img{transform:scale(1.025)}}
+.ow-ed-arrivals{border-top:1px solid #d9d6ce}
+.ow-ed-empty{border:1px solid #d9d6ce;padding:40px;max-width:800px;background:#f0eee7}
+.ow-editorial-page .ow-ed-empty h3{font-size:32px;margin:0 0 16px}
+.ow-ed-empty>p:last-child{max-width:580px;margin:0;font-size:15px;line-height:1.7}
+.ow-ed-product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;list-style:none;margin:0;padding:0}
+.ow-ed-product-image{aspect-ratio:2/3;overflow:hidden;background:#e8e3da}
+.ow-ed-product-image img{width:100%;height:100%;object-fit:cover}
+.ow-editorial-page .ow-ed-product h3{font:500 16px/1.45 var(--ow-font-body);letter-spacing:0;margin:16px 0 8px}
+.ow-ed-price{font:500 17px/1.5 var(--ow-font-body)}.ow-ed-price ins{background:none}.ow-ed-price del{color:var(--ow-muted);font-size:14px}
+.ow-ed-stock,.ow-ed-colours{font:12px/1.5 var(--ow-font-body);margin:8px 0;color:var(--ow-muted)}
+.ow-ed-link{display:inline-flex;align-items:center;gap:20px;min-height:44px;color:var(--ow-brand);border-bottom:1px solid var(--ow-brand);font:500 14px/1.4 var(--ow-font-body)}
+.ow-ed-panel>.ow-ed-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center}
+.ow-ed-panel figure{aspect-ratio:1.1}.ow-ed-panel p:not(.ow-ed-eyebrow){max-width:420px;font-size:16px;line-height:1.8}
+.ow-ed-collection{background:#e7e8df}
+.ow-ed-collection figure img{object-position:50% 65%;transform:scale(1.6)}
+.ow-ed-story figure{aspect-ratio:1.15}
+.ow-ed-note{font-size:12px!important;color:var(--ow-muted);margin-top:24px}
+.ow-ed-confidence{border-top:1px solid #d9d6ce}
+.ow-ed-help-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:48px}
+.ow-editorial-page .ow-ed-help-grid h3{font-size:26px;margin:0 0 16px}.ow-ed-help-grid p{font-size:14px;line-height:1.75}
+.ow-editorial-page :where(#main-content) .ow-scope a:focus-visible{outline:2px solid var(--ow-brand);outline-offset:5px}
+@media(max-width:1024px){.ow-ed-wrap{width:calc(100% - 48px)}.ow-ed-hero-copy{padding:40px 24px}.ow-ed-hero{grid-template-columns:42% 58%}.ow-editorial-page .ow-ed-hero h1{font-size:64px}.ow-ed-panel>.ow-ed-wrap{gap:40px}.ow-ed-section{padding-block:64px}.ow-ed-categories{gap:20px}}
+@media(max-width:767px){.ow-ed-hero{display:flex;flex-direction:column;min-height:0}.ow-ed-hero figure{min-height:0;height:410px}.ow-ed-hero-copy{padding:36px 24px 40px}.ow-editorial-page .ow-ed-hero h1{font-size:56px}.ow-ed-hero-copy>p:not(.ow-ed-eyebrow){max-width:450px}.ow-ed-panel>.ow-ed-wrap{grid-template-columns:1fr;gap:32px}.ow-ed-panel figure{max-height:480px}.ow-ed-help-grid{gap:24px}.ow-ed-product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.ow-ed-wrap{width:calc(100% - 40px)}.ow-ed-section{padding-block:52px}.ow-ed-hero figure{height:350px}.ow-ed-hero figure img{object-position:54% 40%}.ow-ed-hero-copy{padding:30px 20px 34px}.ow-editorial-page .ow-ed-hero h1{font-size:49px;margin-bottom:20px}.ow-ed-hero-copy>p:not(.ow-ed-eyebrow){font-size:15px;margin-bottom:24px}.ow-ed-hero .ow-button{width:100%;justify-content:space-between}.ow-ed-eyebrow{margin-bottom:14px!important}.ow-ed-caption{font-size:11px;padding-block:14px}.ow-ed-categories{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}.ow-ed-category:first-child{grid-column:1/-1}.ow-ed-category:nth-child(n){margin-top:0}.ow-ed-category:first-child figure{aspect-ratio:1.12}.ow-ed-category:first-child img{object-position:50% 28%}.ow-ed-category:not(:first-child) figure{aspect-ratio:3/4}.ow-editorial-page .ow-ed-category h3{font-size:23px}.ow-ed-category>div{align-items:start;flex-direction:column;padding-top:12px;gap:4px}.ow-ed-category:first-child>div{flex-direction:row;align-items:center}.ow-ed-category>p{font-size:11px}.ow-ed-image-note{font-size:10px;bottom:8px;left:8px;padding:4px 6px;max-width:calc(100% - 16px)}.ow-ed-empty{padding:24px}.ow-editorial-page .ow-ed-empty h3{font-size:28px}.ow-ed-product-grid{gap:24px 14px}.ow-editorial-page .ow-ed-product h3{font-size:14px}.ow-ed-price{font-size:16px}.ow-ed-panel figure{aspect-ratio:1.12}.ow-ed-panel p:not(.ow-ed-eyebrow){font-size:15px}.ow-ed-help-grid{grid-template-columns:1fr;gap:26px}.ow-ed-help-grid>div{border-top:1px solid #d9d6ce;padding-top:24px}.ow-editorial-page .ow-ed-help-grid h3{font-size:25px;margin-bottom:10px}}
+@media(max-width:375px){.ow-ed-hero figure{height:326px}.ow-editorial-page .ow-ed-hero h1{font-size:46px}.ow-ed-wrap{width:calc(100% - 32px)}.ow-ed-hero-copy{padding-inline:16px}}
+@media(prefers-reduced-motion:reduce){.ow-ed-category img,.ow-ed-product img{transition:none}}
+
+/* 4B: reconcile inherited Kapee prose and the approved campaign's rhythm. */
+.ow-editorial-page :where(#main-content) .ow-scope p{font-family:var(--ow-font-body)}
+.ow-editorial-page :where(#main-content) .ow-scope h1,.ow-editorial-page :where(#main-content) .ow-scope h2,.ow-editorial-page :where(#main-content) .ow-scope h3,.ow-editorial-page :where(#main-content) .ow-scope em{font-weight:500}
+.ow-editorial-page :where(#main-content) .ow-scope h2{font-size:clamp(2.125rem,3.4vw,2.875rem)}
+.ow-ed-section{padding-block:44px}
+#ow-categories{padding-top:88px;scroll-margin-top:130px}
+.ow-ed-categories{grid-template-columns:1.16fr 1fr 1fr;gap:24px}
+.ow-ed-category:nth-child(3){margin-top:20px}
+.ow-ed-category:nth-child(1) figure{aspect-ratio:4/5.2}
+.ow-ed-category figure{aspect-ratio:4/5}
+.ow-ed-category figure img{object-position:center top}
+.ow-ed-hero{background:#eee9df}
+.ow-ed-hero-copy{padding-block:48px}
+.ow-editorial-page .ow-ed-hero h1{font-size:clamp(3.5rem,5.7vw,5.375rem);line-height:1.03}
+.ow-ed-hero-copy>p:not(.ow-ed-eyebrow){color:var(--ow-muted);font-size:15px}
+.ow-ed-arrivals{padding-top:48px;padding-bottom:72px}
+.ow-ed-empty{max-width:none;padding:28px 32px;border:0;border-left:3px solid var(--ow-brand);background:#f0eee7}
+.ow-ed-empty .ow-ed-link{margin-top:16px}
+.ow-ed-collection{padding-block:48px}
+.ow-ed-panel>.ow-ed-wrap{grid-template-columns:1fr 1fr}
+.ow-ed-collection figure{width:100%;max-width:520px;aspect-ratio:5/4}
+.ow-editorial-page .ow-ed-collection h2{font-size:clamp(2.375rem,4.2vw,3.875rem)}
+.ow-ed-story{padding-top:88px;padding-bottom:44px}
+.ow-ed-story>.ow-ed-wrap{grid-template-columns:1.15fr 1fr;gap:72px}
+.ow-ed-story figure{aspect-ratio:3/2}
+.ow-editorial-page .ow-ed-story h2{font-size:clamp(2.25rem,3.8vw,3.25rem)}
+.ow-ed-confidence{padding-top:48px;padding-bottom:64px}
+.ow-editorial-page #main-content article.page{margin-bottom:0}
+.ow-ed-product-grid{overflow-wrap:anywhere}
+@media(max-width:1100px){.ow-ed-hero,.ow-ed-hero figure{min-height:500px}.ow-editorial-page .ow-ed-hero h1{font-size:4rem}.ow-ed-story>.ow-ed-wrap{gap:40px}}
+@media(min-width:651px) and (max-width:900px){.ow-ed-hero{display:grid;grid-template-columns:40% 60%;min-height:480px}.ow-ed-hero figure{height:auto;min-height:480px}.ow-ed-hero-copy{padding:30px}.ow-editorial-page .ow-ed-hero h1{font-size:3.3125rem}.ow-ed-hero-copy>p:not(.ow-ed-eyebrow){font-size:14px}}
+@media(max-width:650px){
+ .ow-ed-section{padding-block:40px}
+ #ow-categories{padding-top:40px;scroll-margin-top:88px}
+ .ow-ed-hero{min-height:0}.ow-ed-hero figure{min-height:0;height:350px}
+ .ow-ed-hero figure img{object-position:var(--ow-hero-mobile-x,52%) var(--ow-hero-mobile-y,50%)}
+ .ow-ed-hero-copy{padding:24px 20px 26px}
+ .ow-editorial-page .ow-ed-hero h1{font-size:3.0625rem;line-height:1.02;margin:12px 0 14px}
+ .ow-ed-hero .ow-ed-eyebrow{margin-bottom:0!important}
+ .ow-ed-hero-copy>p:not(.ow-ed-eyebrow){font-size:14px;line-height:1.65;margin-bottom:20px}
+ .ow-ed-categories{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}
+ .ow-ed-category:nth-child(n){margin-top:0}
+ .ow-ed-category:nth-child(1) figure{aspect-ratio:1.12}
+ .ow-ed-category:first-child img{object-position:center top}
+ .ow-ed-category:not(:first-child) figure{aspect-ratio:2/3}
+ .ow-ed-category>p{font-size:12px;line-height:1.5}
+ .ow-ed-arrivals{padding-top:32px;padding-bottom:40px}
+ .ow-ed-empty{padding:22px 20px}
+ .ow-editorial-page .ow-ed-empty h3{font-size:1.625rem}
+ .ow-ed-empty>p:last-of-type{font-size:14px;line-height:1.65}
+ .ow-ed-collection{padding-top:24px;padding-bottom:32px}
+ .ow-ed-panel>.ow-ed-wrap,.ow-ed-story>.ow-ed-wrap{grid-template-columns:1fr;gap:26px}
+ .ow-ed-collection figure{aspect-ratio:1.12}
+ .ow-editorial-page .ow-ed-collection h2{font-size:2.6875rem;margin-bottom:20px}
+ .ow-ed-story figure{aspect-ratio:1.2}
+ .ow-editorial-page .ow-ed-story h2{font-size:2.3125rem;margin-bottom:20px}
+ .ow-ed-confidence{padding-top:32px;padding-bottom:40px}
+ .ow-ed-help-grid{gap:20px}.ow-ed-help-grid>div{padding-top:20px}
+}
+@media(max-width:375px){.ow-ed-hero figure{height:326px}.ow-ed-hero-copy{padding:22px 16px 24px}.ow-editorial-page .ow-ed-hero h1{font-size:2.875rem}.ow-editorial-page .ow-ed-collection h2{font-size:2.4375rem}.ow-editorial-page .ow-ed-story h2{font-size:2.125rem}}
+/* Match campaign line length without forcing no-wrap; remove shell's generic page gap. */
+.ow-editorial-page .ow-site-footer{margin-top:0}
+@media(min-width:901px){.ow-ed-hero-copy{padding-right:24px}.ow-editorial-page .ow-ed-hero h1{letter-spacing:-.055em;margin:24px 0}}
